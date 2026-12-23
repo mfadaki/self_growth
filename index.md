@@ -118,5 +118,4 @@ layout: default
 - Your beliefs (value system), mental frameworks, past wounds, and experiences shape how you interpret a single situation; it is the meaning you construct that gives rise to negative emotions (anxiety, anger, resentment, and fear).
 
 
-
 ---
