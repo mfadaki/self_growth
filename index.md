@@ -55,7 +55,7 @@ layout: default
 - End of suffering: Create a **Distance** between **I** and my body(physical) and mind(mental).
 - We may refer to our mind as the Third person, like shut up mind.
 
-**Note:** All key negative emotions (Anger, Anxiety, Resentment) are always directed to somebody. This is a poison that we drink, and we die not them.
+**Note:** All key negative emotions (Anger, Anxiety, Resentment, Fear) are always directed to somebody. This is a poison that we drink, and we die not them.
 
 [Source](https://www.youtube.com/watch?v=lJCUC0mRkPo){:target="_blank"}
 
@@ -73,17 +73,50 @@ layout: default
 # Communication:
 
 - Just communicating your NEED, instead of proving what is right!
-  - The logic behind an action is NOT important.
-- No والدگری
+  - The **logic** behind an action is NOT important.
+- No 
+  - والدگری
   - توبیخ
   - سرزنش
-  - 
+  - Questioning (asking Why?)
+- Respect (Always)
+- Don't say: "You did this!". Say "It happened like ...".
+- 3 Steps:
+  1. What **Happened** Not what **you** did. Example: Incorrect: Why did you pour the team on my papers? Correct: Tea was poured on my papers.
+  2. My **Feeling**: When it happened what I have felt.
+  3. Explain my **Need**: Next time, we (not you) do not over-fill the tea mug.
+
+---
+
+# Tunnel Vision (Selective Attention):
+
+- When you enter a situation with a default belief (what she did in the past), your mind only registers evidence that confirms that belief and misses the bigger picture.
+- **Confirmation bias** operates at three levels: **selective attention** (spotting confirming cues), **selective interpretation** (reading ambiguous moments through that lens), and **selective memory** (recalling moments that fit the narrative more easily than those that contradict it). Under emotional stress, threat circuits reinforce a feedback loop where emotion fuels belief, belief narrows perception, and perception reinforces the emotion. 
+
+---
+
+# Changing vs Influence
+
+- It is impossible to change the romantic partner.
+- If we behave correctly, irrespective of her wrongdoings, our positive behavior may Positively **influence** her attitude.
+
+---
+
+# Negative Loop
+
+
 
 ---
 
 # Quick Fixes:
 
-
+- 
+- Not being a Detective
 - Policy of 4-2-2 for managing the frequency (Family+Personal+Socialize)
   - 2 hours per week spending with our own child.
+- We are a Team, and the Problem is the **Third** entity.
+- Your beliefs (value system), mental frameworks, past wounds, and experiences shape how you interpret a single situation; it is the meaning you construct that gives rise to negative emotions (anxiety, anger, resentment, and fear).
+
+
+
 ---
