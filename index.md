@@ -4,7 +4,17 @@ layout: default
 ---
 
 
-# PhD Roadmap to ADP
+# Negative and Positive Thoughts
+
+## [Conscious vs Unconscious thoughts]()
+- There is not **Negative** or **Positive** thoughts.
+- **Positive** thoughts are **Conscious** and **Negative** thoughts are **Unconscious**.
+
+## Mental Diarrhea
+
+
+
+## [Keyboard to Mental Thoughts](https://www.youtube.com/watch?v=xCtMcg9kSdI)
 
 **Path:** Background → MDP / Exact DP → RL → ADP → Unified framework → Research
 
@@ -17,8 +27,6 @@ There are three milestones, and the details are as follows:
 ### Milestone 1: Confirmation of Candidature
 
 First milestone; your candidature stays probationary until you pass. Submit documentation at least 15 days before you present to the panel and wider research community.
-
-<div style="page-break-after: always; break-after: page;"></div>
 
 
 -  **Research proposal**: written documentation setting out the project, its aims, significance, and your theoretical or conceptual framework.
