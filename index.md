@@ -14,7 +14,7 @@ layout: default
 
 
 
-## [Keyboard to Mental Thoughts](https://www.youtube.com/watch?v=xCtMcg9kSdI)
+## [Keyboard to Mental Thoughts](https://www.youtube.com/watch?v=xCtMcg9kSdI){:target="_blank"}
 
 **Path:** Background → MDP / Exact DP → RL → ADP → Unified framework → Research
 
