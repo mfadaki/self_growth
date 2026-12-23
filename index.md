@@ -82,7 +82,7 @@ layout: default
 - Respect (Always)
 - Don't say: "You did this!". Say "It happened like ...".
 - 3 Steps:
-  1. What **Happened** Not what **you** did. Example: Incorrect: Why did you pour the team on my papers? Correct: Tea was poured on my papers.
+  1. What **Happened** Not what **you** did. <u>Example</u>: Incorrect: Why did you pour the team on my papers? Correct: Tea was poured on my papers. This is called **Neutral Describing** what happened without pointing to **You**.
   2. My **Feeling**: When it happened what I have felt.
   3. Explain my **Need**: Next time, we (not you) do not over-fill the tea mug.
 
