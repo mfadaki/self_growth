@@ -1,5 +1,5 @@
 ---
-title: "PhD Journey"
+title: "Self Growth"
 layout: default
 ---
 
@@ -17,6 +17,9 @@ There are three milestones, and the details are as follows:
 ### Milestone 1: Confirmation of Candidature
 
 First milestone; your candidature stays probationary until you pass. Submit documentation at least 15 days before you present to the panel and wider research community.
+
+<div style="page-break-after: always; break-after: page;"></div>
+
 
 -  **Research proposal**: written documentation setting out the project, its aims, significance, and your theoretical or conceptual framework.
 -  **Methodology and an initial review of literature and references**: how the project will be undertaken, plus a first literature review showing how your work relates to the existing body of knowledge.
