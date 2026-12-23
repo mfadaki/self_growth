@@ -78,13 +78,25 @@ layout: default
   - والدگری
   - توبیخ
   - سرزنش
-  - Questioning (asking Why?)
+  - Questioning (asking Why?) --> Stimulate the Defensiveness
 - Respect (Always)
 - Don't say: "You did this!". Say "It happened like ...".
-- 3 Steps:
+
+## 3 Steps Policy for Communication:
   1. What **Happened** Not what **you** did. <u>Example</u>: Incorrect: Why did you pour the team on my papers? Correct: Tea was poured on my papers. This is called **Neutral Describing** what happened without pointing to **You**.
   2. My **Feeling**: When it happened what I have felt.
   3. Explain my **Need**: Next time, we (not you) do not over-fill the tea mug.
+
+## Neuroplasticity (is the brain's ability to change and grow):
+
+- During change, our mind has a tendency to go back to the old habit.
+- Why? We used to it and it gets less energy.
+- So, giving the chance to our romantic partner to make the same mistake again.
+  - Repeating the same mistake does not necessarily mean Stubbornness (لج بازی).
+  - Her mind may be tired --> Do. ot criticize her.
+- When emotions are very high (heated):
+  - There is a higher chance that we make the same mistake again.
+  - Wait for the emotion to calm down. 
 
 ---
 
@@ -102,11 +114,38 @@ layout: default
 
 ---
 
+# Hypervigilance (گوش بزنگی)
+
+- Hypervigilance is a symptom—not a standalone diagnosis—where your nervous system stays stuck in high alert, constantly scanning for threats even when you're safe. Think of your fight-or-flight threat detector with the volume turned all the way up.
+- 
+
+---
+
 # Negative Loop
 
 
 
 ---
+
+# Seeing Partner's Distress (دیدن رنجش طرف مقابل)
+
+
+
+---
+
+# Mind Traps:
+
+1. Comparing what I did with what she did.
+   - Solution: Do not ask the questions starting with 'Why?'.
+2. Mistrust
+   - Current Mind: If she lies, because she is intentionally wants to deceive me --> 
+   - Solution (Updated Mind): 
+     - She lies as she wants to protect the relationship. 
+     - Or, to protect her peace.
+     - Or, she has always used this defensive mechanism as a kid to protect herself against Blaming/Judgmental/Critical parents/teachers/....
+
+---
+
 
 # Quick Fixes:
 
