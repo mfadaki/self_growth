@@ -6,7 +6,7 @@ layout: default
 # Negative and Positive Thoughts
 
 ## Conscious vs Unconscious thoughts
-- There is not **Negative** or **Positive** thoughts.
+- There is no **Negative** or **Positive** thoughts.
 - Removing Negative thoughts is impossible as the mind goes back to it (Monkey example).
 - **Positive** thoughts are **Conscious** and **Negative** thoughts are **Unconscious**.
 
@@ -66,7 +66,45 @@ layout: default
 - To repair the relationship, first, we need to be kind to ourselves.
 - Kristin Neff' Theory: 
   - Give permission to yourself to treat you kindly.
-  - It is not **selfish** that if your romantic partner does not do/contribute/make-love/..., you force yourself to do it or keep the current level.
+  - It is not **selfish** that if your romantic partner does not do/contribute/make-love/..., you force yourself to do it or keep it at the current level.
+
+---
+
+# Negative Loop (بیش فعالی سیستم خطر)
+
+
+## Hypervigilance (گوش بزنگی)
+
+- Hypervigilance is a symptom—not a standalone diagnosis—where your nervous system stays stuck in high alert, constantly scanning for threats even when you're safe. Think of your fight-or-flight threat detector with the volume turned all the way up.
+- If we go camping, small noise triggers a threat. If we hear the same noise in the backyard, we won't be sensitive that much.
+- Anyone's mind could be in Hypervigilance state in the current time due to: 1. experiences in the childhood, 2. repetitive experiences with the environment (like our wife who makes the same mistake.)
+- Hypervigilant mind results in:
+  - Blind spots (emotional). It does not see the positives --> Tunnel Vision (Selective Attention).
+  - Rumination (repetitive thoughts of Why? why she did this? why she said that? ...)
+  - Excessive emotions (Anger, Resentment, Anxiety, Fear)
+
+## Loop
+
+- Due to past traits, Hoda does something ...
+- Masih's Hypervigilance (سیستم خطر بیش فعال میشه): 
+  - Detective
+  - Asking Why questions?
+  - Criticizing (توبیخ)(مثل والد سرزنش گر)
+  - Result in Masih --> Negative Emotions (Anger, Resentment, Anxiety, Fear) --> Loop back to the previous items
+  - Result in Hoda --> بیش فعال کردن سیستم خطرش
+- Hoda's Hypervigilance (سیستم خطر بیش فعال میشه):
+  - Fear (since this relationship is important to her)
+    - She thinks if she tells the truth or be transparent --> We may have another major issue.
+  - Fear --> Defensive Mechanism: Lying (Denial, Fabrication, Minimization, Exaggeration, Omission and lack of Transparency).
+- Masih's Hypervigilance (سیستم خطر بیش فعال میشه):
+  - If she lies --> She is hiding something --> She has done much more (what I have found is the tip of iceberg) --> she does not value the relationship.
+  - Finding evidence (detective) --> توبیخ
+  - Result in Masih --> Negative Emotions (Anger, Resentment, Anxiety, Fear) --> Loop back to the previous items
+  - Result in Hoda --> بیش فعال کردن سیستم خطرش
+- Hoda's Hypervigilance (سیستم خطر بیش فعال میشه):
+  - She lies again to protect the first lie or calm down the situation.
+
+**Solution: Communication Mechanism**
 
 ---
 
@@ -96,7 +134,21 @@ layout: default
   - Her mind may be tired --> Do. ot criticize her.
 - When emotions are very high (heated):
   - There is a higher chance that we make the same mistake again.
-  - Wait for the emotion to calm down. 
+  - Wait for the emotion to calm down.
+
+## 4-Step Communication Model
+
+### 1. Verbal or Behavioral Soothing (See, Understand, Tolerate) (نوازش کلامی یا رفتاری: ببینیم، درک کنیم، تحمل کنیم)
+Instead of immediately questioning, correcting, or challenging a mistake, start with warmth and acknowledgment. See their distress, understand why they're reacting that way, and tolerate their discomfort without getting reactive (for example: "I can see this unsettled you, and I get why you're feeling overwhelmed—I know this relationship matters to you").
+
+### 2. Attunement and Giving Space (هماهنگی و فرصت دادن)
+Resist the urge to debate, criticize, or immediately prove your point. Meet them where they are—just like letting them play the music they enjoy in the car—and give them room to settle. Once they stop feeling fought against, their defensiveness naturally drops.
+
+### 3. Setting Structure Through Mutual Agreement (ساختار دادن و توافق دوطرفه)
+Only after safety and calm are restored do you move into problem-solving. Frame boundaries not as rules imposed from above, but as shared "protective walls" you build together so both of you can feel secure and respected in the relationship.
+
+## 4. Mutual Care: Looking Beneath the Defenses (مراقبت از خود و همسر)
+Take care of both yourself and your partner by remembering what sits underneath a tough exterior. Persistent resistance or saying "no" often hides old pain or fear—not malice. When someone feels genuinely safe rather than attacked, they can finally put down the defenses they've carried since childhood.
 
 ---
 
@@ -114,14 +166,11 @@ layout: default
 
 ---
 
-# Hypervigilance (گوش بزنگی)
-
-- Hypervigilance is a symptom—not a standalone diagnosis—where your nervous system stays stuck in high alert, constantly scanning for threats even when you're safe. Think of your fight-or-flight threat detector with the volume turned all the way up.
 - 
 
----
 
-# Negative Loop
+
+
 
 
 
