@@ -81,12 +81,14 @@ layout: default
   - Blind spots (emotional). It does not see the positives --> Tunnel Vision (Selective Attention).
   - Rumination (repetitive thoughts of Why? why she did this? why she said that? ...)
   - Excessive emotions (Anger, Resentment, Anxiety, Fear)
-- Hypervigilance state --> High Cortisol Level --> گوظ بزنگی افزوده
+- Hypervigilance state --> High Cortisol Level --> گوش بزنگی افزوده
 
 ## Paul Gilbert’s Three-Systems Model
 According to Paul Gilbert’s three-systems model (the founder of Compassion-Focused Therapy), the human brain has three distinct systems for regulating emotions. Mental well-being and relationship quality depend on the balance among these three systems; when the threat system becomes overactive and dominant, rational communication and intimacy break down.
 
-[assets/images/three-systems.png]
+![three-systems](assets/images/three-systems.png)
+
+
 
 ## Loop
 
