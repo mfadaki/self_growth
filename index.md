@@ -70,8 +70,7 @@ layout: default
 
 ---
 
-# Negative Loop (بیش فعالی سیستم خطر)
-
+# Negative Loop (بیش فعالی سیستم تهدید و خطر)
 
 ## Hypervigilance (گوش بزنگی)
 
@@ -82,12 +81,12 @@ layout: default
   - Blind spots (emotional). It does not see the positives --> Tunnel Vision (Selective Attention).
   - Rumination (repetitive thoughts of Why? why she did this? why she said that? ...)
   - Excessive emotions (Anger, Resentment, Anxiety, Fear)
+- Hypervigilance state --> High Cortisol Level --> گوظ بزنگی افزوده
 
 ## Loop
 
 - Due to past traits, Hoda does something ...
 - Masih's Hypervigilance (سیستم خطر بیش فعال میشه): 
-  - Detective
   - Asking Why questions?
   - Criticizing (توبیخ)(مثل والد سرزنش گر)
   - Result in Masih --> Negative Emotions (Anger, Resentment, Anxiety, Fear) --> Loop back to the previous items
@@ -97,12 +96,14 @@ layout: default
     - She thinks if she tells the truth or be transparent --> We may have another major issue.
   - Fear --> Defensive Mechanism: Lying (Denial, Fabrication, Minimization, Exaggeration, Omission and lack of Transparency).
 - Masih's Hypervigilance (سیستم خطر بیش فعال میشه):
-  - If she lies --> She is hiding something --> She has done much more (what I have found is the tip of iceberg) --> she does not value the relationship.
-  - Finding evidence (detective) --> توبیخ
+  - If she lies --> She is hiding something --> She has done much more (what I have found is the tip of iceberg) --> she does not value the relationship --> If I found this, she has done another 10 which I could not find.
+  - Finding evidence (Detective) --> توبیخ
   - Result in Masih --> Negative Emotions (Anger, Resentment, Anxiety, Fear) --> Loop back to the previous items
+    - Interpretation of lie as she wants to deceive me.
   - Result in Hoda --> بیش فعال کردن سیستم خطرش
 - Hoda's Hypervigilance (سیستم خطر بیش فعال میشه):
   - She lies again to protect the first lie or calm down the situation.
+- Loop ...
 
 **Solution: Communication Mechanism**
 
@@ -145,10 +146,29 @@ Instead of immediately questioning, correcting, or challenging a mistake, start 
 Resist the urge to debate, criticize, or immediately prove your point. Meet them where they are—just like letting them play the music they enjoy in the car—and give them room to settle. Once they stop feeling fought against, their defensiveness naturally drops.
 
 ### 3. Setting Structure Through Mutual Agreement (ساختار دادن و توافق دوطرفه)
-Only after safety and calm are restored do you move into problem-solving. Frame boundaries not as rules imposed from above, but as shared "protective walls" you build together so both of you can feel secure and respected in the relationship.
+Only after safety and calm are restored do you move into problem-solving. **Frame boundaries** not as rules imposed from above, but as shared "protective walls" you build together so both of you can feel secure and respected in the relationship.
 
 ## 4. Mutual Care: Looking Beneath the Defenses (مراقبت از خود و همسر)
-Take care of both yourself and your partner by remembering what sits underneath a tough exterior. Persistent resistance or saying "no" often hides old pain or fear—not malice. When someone feels genuinely safe rather than attacked, they can finally put down the defenses they've carried since childhood.
+Take care of both yourself and your partner by remembering what sits underneath a tough exterior. Persistent resistance or saying "no" often hides old pain or fear—not malice. When someone feels genuinely safe rather than attacked, they can finally put down the defenses they've carried since childhood. Use "I and You need to ...". Bring 'I' to the conversation.
+
+## Temporary Approach
+- Hoda is 4-5 year old girl who is teremondesly feared --> در حالت بیش فعالی سیستم خطر --> Can't make right decisions
+- Do not use logic or criticize a 4-year old girl
+  - Otherwise, she get afraid again --> lying 
+- Taking her out of **Threat** state --> Get her to **Safety** state
+- Mentoring her on what is a good structure for our relationship
+  - Do not use 'You should ...', say 'We need ...'.
+- Understand that if she feels distress or threatened (not emotional safety) --> She lies.
+- We don't know what hurts her in the childhood --> I should not put myself in the position of the same person who hurt her.
+  - I should improve the awareness in her mind.
+- If she feels safe again --> She will not use the same defensive mechanism again (probably, if it is not her core personal trait).
+
+## Is it just a Defensive Mechanism?
+- The aim is to shut down the سیستم خطر بیش فعال
+- The threat system is **NOT** necessarily activated when something happens, or during a heated discussion, or ...
+- If I am a people-pleaser and needs other's confirmation and approval --> If I do not say something specific or does not do something (leaving the funeral) --> I won't be seen by others as I like and do not receive their approval --> So my decision (what I say or do) is in line with getting the approval (Halloween Party)
+- Under these there is an **Activated Hypervigilant Threat System** --> Outside manifestations becomes the above actions or words.
+- Both lying and people-pleasing **maybe** the results of **Activated Hypervigilant Threat System**.
 
 ---
 
@@ -166,18 +186,10 @@ Take care of both yourself and your partner by remembering what sits underneath 
 
 ---
 
-- 
-
-
-
-
-
-
-
----
-
 # Seeing Partner's Distress (دیدن رنجش طرف مقابل)
-
+- Each partner should see the other partner's distress when he/she makes a decisions or says something.
+- Put yourself in the shows of the other party to see how our words/actions makes him/her feel.
+- If both parties do this, the joint probability that both fail in a situation is minimal.
 
 
 ---
@@ -196,10 +208,8 @@ Take care of both yourself and your partner by remembering what sits underneath 
 ---
 
 
-# Quick Fixes:
+# Other Notes:
 
-- 
-- Not being a Detective
 - Policy of 4-2-2 for managing the frequency (Family+Personal+Socialize)
   - 2 hours per week spending with our own child.
 - We are a Team, and the Problem is the **Third** entity.
