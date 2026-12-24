@@ -49,24 +49,9 @@ h1,h2,h3,h4{
 
 /* Heading color hierarchy (add right here) */
 h1{
-    color:#1f2328;
+    color:#116329;
 }
 
-h2{
-    color:#383f47;
-}
-
-h3{
-    color:#505862;
-}
-
-h4{
-    color:#656d76;
-}
-
-h5,h6{
-    color:#6e7781;
-}
 
 
 code{
