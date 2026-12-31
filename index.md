@@ -213,6 +213,29 @@ Take care of both yourself and your partner by remembering what sits underneath 
      - Or, she has always used this defensive mechanism as a kid to protect herself against Blaming/Judgmental/Critical parents/teachers/....
 
 ---
+# 5 Criteria for Assessing a Partner's Trustworthiness
+
+Based on **What Makes Love Last** by John Gottman (and Nan Silver), the five observable criteria for assessing a partner's trustworthiness are:
+
+1. **Honesty:** Avoiding lies and excuses instead of facing the truth. Gottman emphasizes objectively evaluating whether the person has lied to you before or whether you have observed them lying to others.
+2. **Transparency:** Openly sharing information relevant to the relationship—including stressors, goals, and everyday details—without secrecy. In Gottman's words, when you ask, "Where have you been?", a trustworthy partner should answer without hesitation or evasion.
+3. **Accountability:** Keeping promises, being clear about the details of important decisions and actions, and aligning words and commitments with actual behavior. If someone remains vague and says, "Just trust me," Gottman considers that an inappropriate response that warrants skepticism.
+4. **Ethical Actions:** Acting fairly and justly, with values and ethics that align with your own. Gottman notes that if you are not comfortable with someone's morals, you should not continue the relationship.
+5. **Proof of Alliance:** Showing practical support and loyalty so it is clear that your partner genuinely has your interests and well-being at heart—rather than prioritizing self-interest or forming alliances against you.
+
+The core takeaway of this model is that trust is not built by words alone, but through **alignment between words, commitments, and observable behavior** over time.
+
+---
+
+# Gottman's Trust Revival Method
+
+In **What Makes Love Last?: How to Build Trust and Avoid Betrayal** (also outlined on [The Gottman Institute blog](https://www.gottman.com/blog/reviving-trust-after-an-affair/)), John Gottman and Nan Silver define three phases for repairing trust:
+
+- **Atone:** In this first phase, the partner who broke trust must take full responsibility for their behavior—without being defensive, making excuses, or blaming the other person—and work to make amends. Without this phase, the next two phases cannot succeed.
+- **Attune:** Partners focus on understanding and respecting each other's inner worlds, openly sharing vulnerabilities and needs, and developing a new way to meet both partners' needs.
+- **Attach:** Once accountability and attunement are established, emotional bond and intimacy (including physical intimacy) are rebuilt so trust can deepen in the relationship.
+
+---
 
 
 # Other Notes:
