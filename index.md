@@ -116,6 +116,23 @@ According to Paul Gilbert’s three-systems model (the founder of Compassion-Foc
 
 ---
 
+
+# Gottman's Four Horsemen of the Apocalypse
+
+John Gottman identified four **Negative Communication Patterns** that strongly predict relationship breakdown when left unchecked:
+
+## Criticism: 
+Attacking your partner's character or personality rather than addressing a specific behavior or complaint (e.g., saying "You are selfish" instead of "I felt hurt when you didn't tell me").
+## Contempt: 
+Treating your partner with disrespect, mockery, sarcasm, eye-rolling, or moral superiority—signaling disgust rather than disagreement.
+## Defensiveness: 
+Responding to a complaint by making excuses, playing the victim, or counter-attacking instead of taking responsibility for your part in the issue.
+## Stonewalling: 
+Withdrawing from the conversation, shutting down, or giving the silent treatment—leaving your partner feeling ignored and making conflict resolution impossible.
+
+
+---
+
 # Communication:
 
 - Just communicating your NEED, instead of proving what is right!
@@ -176,6 +193,7 @@ Take care of both yourself and your partner by remembering what sits underneath 
 - If I am a people-pleaser and needs other's confirmation and approval --> If I do not say something specific or does not do something (leaving the funeral) --> I won't be seen by others as I like and do not receive their approval --> So my decision (what I say or do) is in line with getting the approval (Halloween Party)
 - Under these there is an **Activated Hypervigilant Threat System** --> Outside manifestations becomes the above actions or words.
 - Both lying and people-pleasing **maybe** the results of **Activated Hypervigilant Threat System**.
+
 
 ---
 
